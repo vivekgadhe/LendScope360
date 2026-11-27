@@ -1,0 +1,15 @@
+kpi,value
+loan_record_count,2260701.0
+total_requested_amount_usd,34016115925.0
+total_funded_amount_usd,34004208600.0
+average_requested_loan_usd,15046.931227849467
+average_funded_loan_usd,15041.664056818605
+average_interest_rate_pct,13.092829115111106
+fully_paid_loan_count,1076751.0
+charged_off_loan_count,268559.0
+resolved_loan_count,1345310.0
+resolved_cohort_default_rate_pct,19.962610848057324
+total_payments_received_usd,27314649582.62289
+total_recoveries_usd,325262956.8628928
+principal_received_usd,21489393643.580006
+interest_received_usd,5496560266.059999

@@ -1,0 +1,13 @@
+metric,non_missing_count,missing_count,minimum_exact,maximum_exact,mean_exact,p05_sample,q1_sample,median_sample,q3_sample,p95_sample,quantile_method
+loan_amnt,2260668,33,500.0,40000.0,15046.931227849467,3250.0,8000.0,12800.0,20000.0,35000.0,Chunk-balanced approximate sample
+funded_amnt,2260668,33,500.0,40000.0,15041.664056818605,3200.0,8000.0,12800.0,20000.0,35000.0,Chunk-balanced approximate sample
+int_rate,2260668,33,5.31,30.99,13.092829115111106,6.49,9.49,12.69,15.99,22.35,Chunk-balanced approximate sample
+installment,2260668,33,4.93,1719.83,445.8068228815555,110.75900000000001,251.95,377.72,594.4575,983.2865000000021,Chunk-balanced approximate sample
+annual_inc,2260664,37,0.0,110000000.0,77992.42868706715,28000.0,46000.0,65000.0,93600.0,160000.0,Chunk-balanced approximate sample
+dti,2258957,1744,-1.0,999.0,18.824196436674097,4.98,11.87,17.78,24.41,33.85,Chunk-balanced approximate sample
+total_pymnt,2260668,33,0.0,63296.877916990896,12082.556829495923,,,,,,Chunk-balanced approximate sample
+recoveries,2260668,33,0.0,39859.55,143.87913522148887,,,,,,Chunk-balanced approximate sample
+total_rec_prncp,2260668,33,0.0,40000.0,9505.771587681164,,,,,,Chunk-balanced approximate sample
+total_rec_int,2260668,33,0.0,28192.5,2431.387654472041,,,,,,Chunk-balanced approximate sample
+total_rec_late_fee,2260668,33,-9.5e-09,1484.34,1.5184530378664212,,,,,,Chunk-balanced approximate sample
+out_prncp,2260668,33,0.0,40000.0,4206.891439362171,,,,,,Chunk-balanced approximate sample

@@ -1,0 +1,43 @@
+{
+  "phase": 3,
+  "status": "completed",
+  "source_file": "accepted_loans_phase2_features.csv.gz",
+  "rows_analyzed": 2260701,
+  "source_columns": 194,
+  "chunks_processed": 23,
+  "fact_rows_written": 2260701,
+  "grouped_tables": [
+    "grade",
+    "subgrade",
+    "purpose",
+    "state",
+    "term",
+    "loan_status",
+    "issue_year",
+    "issue_month",
+    "vintage",
+    "income_band",
+    "dti_band"
+  ],
+  "charts_created": 16,
+  "notebooks_created": 4,
+  "row_count_reconciled": true,
+  "quantile_method": "Deterministic chunk-balanced approximate sample",
+  "raw_source_modified": false,
+  "kpis": {
+    "loan_record_count": 2260701,
+    "total_requested_amount_usd": 34016115925.0,
+    "total_funded_amount_usd": 34004208600.0,
+    "average_requested_loan_usd": 15046.931227849467,
+    "average_funded_loan_usd": 15041.664056818605,
+    "average_interest_rate_pct": 13.092829115111106,
+    "fully_paid_loan_count": 1076751,
+    "charged_off_loan_count": 268559,
+    "resolved_loan_count": 1345310,
+    "resolved_cohort_default_rate_pct": 19.962610848057324,
+    "total_payments_received_usd": 27314649582.62289,
+    "total_recoveries_usd": 325262956.8628928,
+    "principal_received_usd": 21489393643.580006,
+    "interest_received_usd": 5496560266.059999
+  }
+}

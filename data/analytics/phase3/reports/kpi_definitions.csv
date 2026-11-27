@@ -1,0 +1,15 @@
+kpi,definition,unit
+loan_record_count,Number of source loan records.,Records
+total_requested_amount_usd,Sum of loan_amnt.,USD
+total_funded_amount_usd,"Sum of funded_amnt. Funded principal, not current balance.",USD
+average_requested_loan_usd,Mean of non-missing loan_amnt.,USD
+average_funded_loan_usd,Mean of non-missing funded_amnt.,USD
+average_interest_rate_pct,Arithmetic mean of int_rate; not balance weighted.,Percent
+fully_paid_loan_count,Count of Fully Paid records.,Records
+charged_off_loan_count,Count of Charged Off records.,Records
+resolved_loan_count,Fully Paid plus Charged Off records.,Records
+resolved_cohort_default_rate_pct,Charged Off / (Fully Paid + Charged Off). The denominator is the Fully Paid plus Charged Off resolved-loan population.,Percent
+total_payments_received_usd,Sum of total_pymnt in the historical snapshot.,USD
+total_recoveries_usd,Sum of recoveries in the historical snapshot.,USD
+principal_received_usd,Sum of total_rec_prncp.,USD
+interest_received_usd,Sum of total_rec_int.,USD
