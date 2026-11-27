@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "lendscope360-audit"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["pandas>=2.2,<3.0", "numpy>=1.26,<3.0"]
+dependencies = ["pandas>=2.2,<3.0", "numpy>=1.26,<3.0", "matplotlib>=3.8,<4", "tabulate>=0.9,<1.0"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -14,3 +14,6 @@ addopts = "-q"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10.0"]
