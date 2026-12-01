@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: lendscope360-phase4-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${LENDSCOPE_DB_NAME:?Database name required}
+      POSTGRES_USER: ${LENDSCOPE_DB_USER:?Database user required}
+      POSTGRES_PASSWORD: ${LENDSCOPE_DB_PASSWORD:?Database password required}
+      PGDATA: /var/lib/postgresql/data/pgdata
+
+    ports:
+      - "127.0.0.1:${LENDSCOPE_DB_PORT:-5434}:5432"
+
+    volumes:
+      - lendscope360_phase4_pgdata:/var/lib/postgresql/data
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 10s
+
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  lendscope360_phase4_pgdata:
+    name: lendscope360_phase4_pgdata

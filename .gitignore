@@ -49,3 +49,5 @@ LendScope360_Phase1_Review.txt
 LendScope360_Phase1_Review.zip
 _phase1_review/
 _phase1_review_unpacked/
+.env.phase4
+!.env.phase4.example
