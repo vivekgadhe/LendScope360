@@ -1,0 +1,195 @@
+field,decision,reason
+id,EXCLUDED,Identifier or URL.
+member_id,EXCLUDED,Identifier or URL.
+loan_amnt,EXCLUDED,Not present in the explicit approved predictor whitelist.
+funded_amnt,EXCLUDED,Not present in the explicit approved predictor whitelist.
+funded_amnt_inv,EXCLUDED,Not present in the explicit approved predictor whitelist.
+term,EXCLUDED,Not present in the explicit approved predictor whitelist.
+int_rate,EXCLUDED,Not present in the explicit approved predictor whitelist.
+installment,EXCLUDED,Not present in the explicit approved predictor whitelist.
+grade,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sub_grade,EXCLUDED,Not present in the explicit approved predictor whitelist.
+emp_title,EXCLUDED,Not present in the explicit approved predictor whitelist.
+emp_length,EXCLUDED,Not present in the explicit approved predictor whitelist.
+home_ownership,INCLUDED,Approved application/origination-time predictor.
+annual_inc,EXCLUDED,Not present in the explicit approved predictor whitelist.
+verification_status,INCLUDED,Approved application/origination-time predictor.
+issue_d,TIME_SPLIT_ONLY,Origination month used only for chronological splitting.
+loan_status,TARGET_ONLY,Observed outcome; never a predictor.
+pymnt_plan,EXCLUDED,Timing unconfirmed; point-in-time review required.
+url,EXCLUDED,Identifier or URL.
+desc,EXCLUDED,Not present in the explicit approved predictor whitelist.
+purpose,INCLUDED,Approved application/origination-time predictor.
+title,EXCLUDED,Not present in the explicit approved predictor whitelist.
+zip_code,EXCLUDED,Not present in the explicit approved predictor whitelist.
+addr_state,EXCLUDED,Geographic proxy risk; excluded from the initial baseline model.
+dti,EXCLUDED,Not present in the explicit approved predictor whitelist.
+delinq_2yrs,INCLUDED,Approved application/origination-time predictor.
+earliest_cr_line,EXCLUDED,Not present in the explicit approved predictor whitelist.
+fico_range_low,EXCLUDED,FICO feature lineage/timing not approved for this baseline.
+fico_range_high,EXCLUDED,FICO feature lineage/timing not approved for this baseline.
+inq_last_6mths,INCLUDED,Approved application/origination-time predictor.
+mths_since_last_delinq,INCLUDED,Approved application/origination-time predictor.
+mths_since_last_record,INCLUDED,Approved application/origination-time predictor.
+open_acc,INCLUDED,Approved application/origination-time predictor.
+pub_rec,INCLUDED,Approved application/origination-time predictor.
+revol_bal,INCLUDED,Approved application/origination-time predictor.
+revol_util,EXCLUDED,Not present in the explicit approved predictor whitelist.
+total_acc,INCLUDED,Approved application/origination-time predictor.
+initial_list_status,INCLUDED,Approved application/origination-time predictor.
+out_prncp,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+out_prncp_inv,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+total_pymnt,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+total_pymnt_inv,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+total_rec_prncp,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+total_rec_int,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+total_rec_late_fee,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+recoveries,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+collection_recovery_fee,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+last_pymnt_d,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+last_pymnt_amnt,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+next_pymnt_d,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+last_credit_pull_d,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+last_fico_range_high,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+last_fico_range_low,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+collections_12_mths_ex_med,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_last_major_derog,EXCLUDED,Timing unconfirmed; point-in-time review required.
+policy_code,EXCLUDED,Not present in the explicit approved predictor whitelist.
+application_type,EXCLUDED,Not present in the explicit approved predictor whitelist.
+annual_inc_joint,EXCLUDED,Not present in the explicit approved predictor whitelist.
+dti_joint,EXCLUDED,Not present in the explicit approved predictor whitelist.
+verification_status_joint,EXCLUDED,Not present in the explicit approved predictor whitelist.
+acc_now_delinq,EXCLUDED,Timing unconfirmed; point-in-time review required.
+tot_coll_amt,EXCLUDED,Timing unconfirmed; point-in-time review required.
+tot_cur_bal,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_acc_6m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_act_il,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_il_12m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_il_24m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_rcnt_il,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_bal_il,EXCLUDED,Timing unconfirmed; point-in-time review required.
+il_util,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_rv_12m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+open_rv_24m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+max_bal_bc,EXCLUDED,Timing unconfirmed; point-in-time review required.
+all_util,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_rev_hi_lim,EXCLUDED,Timing unconfirmed; point-in-time review required.
+inq_fi,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_cu_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+inq_last_12m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+acc_open_past_24mths,EXCLUDED,Timing unconfirmed; point-in-time review required.
+avg_cur_bal,EXCLUDED,Timing unconfirmed; point-in-time review required.
+bc_open_to_buy,EXCLUDED,Timing unconfirmed; point-in-time review required.
+bc_util,EXCLUDED,Timing unconfirmed; point-in-time review required.
+chargeoff_within_12_mths,EXCLUDED,Timing unconfirmed; point-in-time review required.
+delinq_amnt,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mo_sin_old_il_acct,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mo_sin_old_rev_tl_op,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mo_sin_rcnt_rev_tl_op,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mo_sin_rcnt_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mort_acc,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_recent_bc,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_recent_bc_dlq,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_recent_inq,EXCLUDED,Timing unconfirmed; point-in-time review required.
+mths_since_recent_revol_delinq,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_accts_ever_120_pd,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_actv_bc_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_actv_rev_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_bc_sats,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_bc_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_il_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_op_rev_tl,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_rev_accts,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_rev_tl_bal_gt_0,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_sats,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_tl_120dpd_2m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_tl_30dpd,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_tl_90g_dpd_24m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+num_tl_op_past_12m,EXCLUDED,Timing unconfirmed; point-in-time review required.
+pct_tl_nvr_dlq,EXCLUDED,Timing unconfirmed; point-in-time review required.
+percent_bc_gt_75,EXCLUDED,Timing unconfirmed; point-in-time review required.
+pub_rec_bankruptcies,EXCLUDED,Timing unconfirmed; point-in-time review required.
+tax_liens,EXCLUDED,Timing unconfirmed; point-in-time review required.
+tot_hi_cred_lim,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_bal_ex_mort,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_bc_limit,EXCLUDED,Timing unconfirmed; point-in-time review required.
+total_il_high_credit_limit,EXCLUDED,Timing unconfirmed; point-in-time review required.
+revol_bal_joint,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_fico_range_low,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_fico_range_high,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_earliest_cr_line,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_inq_last_6mths,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_mort_acc,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_open_acc,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_revol_util,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_open_act_il,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_num_rev_accts,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_chargeoff_within_12_mths,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_collections_12_mths_ex_med,EXCLUDED,Not present in the explicit approved predictor whitelist.
+sec_app_mths_since_last_major_derog,EXCLUDED,Not present in the explicit approved predictor whitelist.
+hardship_flag,EXCLUDED,Timing unconfirmed; point-in-time review required.
+hardship_type,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_reason,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_status,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+deferral_term,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_amount,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_start_date,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_end_date,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+payment_plan_start_date,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_length,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_dpd,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_loan_status,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+orig_projected_additional_accrued_interest,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_payoff_balance_amount,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+hardship_last_payment_amount,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+disbursement_method,INCLUDED,Approved application/origination-time predictor.
+debt_settlement_flag,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+debt_settlement_flag_date,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+settlement_status,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+settlement_date,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+settlement_amount,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+settlement_percentage,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+settlement_term,EXCLUDED,"Post-origination servicing, payment, recovery or outcome."
+p2_term_months,INCLUDED,Approved application/origination-time predictor.
+p2_emp_length_years_est,INCLUDED,Approved application/origination-time predictor.
+p2_grade_risk_ordinal,INCLUDED,Approved application/origination-time predictor.
+p2_subgrade_risk_ordinal,INCLUDED,Approved application/origination-time predictor.
+p2_issue_year,EXCLUDED,Issue-date metadata; not a model predictor.
+p2_issue_month,EXCLUDED,Issue-date metadata; not a model predictor.
+p2_credit_history_months_at_issue,INCLUDED,Approved application/origination-time predictor.
+p2_fico_midpoint,EXCLUDED,FICO feature lineage/timing not approved for this baseline.
+p2_fico_range_width,EXCLUDED,FICO feature lineage/timing not approved for this baseline.
+p2_loan_amnt_validated,INCLUDED,Approved application/origination-time predictor.
+p2_funded_amnt_validated,INCLUDED,Approved application/origination-time predictor.
+p2_annual_inc_validated,INCLUDED,Approved application/origination-time predictor.
+p2_int_rate_validated_pct,INCLUDED,Approved application/origination-time predictor.
+p2_dti_validated_pct,INCLUDED,Approved application/origination-time predictor.
+p2_revol_util_validated_pct,INCLUDED,Approved application/origination-time predictor.
+p2_is_joint_application,INCLUDED,Approved application/origination-time predictor.
+p2_household_annual_income_validated,INCLUDED,Approved application/origination-time predictor.
+p2_household_dti_validated_pct,INCLUDED,Approved application/origination-time predictor.
+p2_loan_to_household_income_ratio,INCLUDED,Approved application/origination-time predictor.
+p2_installment_to_household_monthly_income_ratio,INCLUDED,Approved application/origination-time predictor.
+p2_funded_to_requested_ratio,INCLUDED,Approved application/origination-time predictor.
+p2_log_loan_amnt,INCLUDED,Approved application/origination-time predictor.
+p2_log_annual_inc,INCLUDED,Approved application/origination-time predictor.
+p2_revolving_balance_to_income_ratio,INCLUDED,Approved application/origination-time predictor.
+p2_open_to_total_account_ratio,INCLUDED,Approved application/origination-time predictor.
+p2_has_recent_2yr_delinquency,INCLUDED,Approved application/origination-time predictor.
+p2_has_public_record,INCLUDED,Approved application/origination-time predictor.
+p2_duplicate_loan_id_flag,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_loan_amount_nonpositive,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_funded_amount_nonpositive,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_funded_exceeds_requested,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_income_negative,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_interest_rate_out_of_range,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_dti_out_of_range,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_revol_util_out_of_range,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_fico_out_of_range,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_fico_range_inverted,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_credit_line_after_issue,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_term_unrecognized,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_grade_unrecognized,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_installment_nonpositive,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_duplicate_loan_id,EXCLUDED,Quality diagnostic or duplicate review indicator.
+p2_flag_missing_core_fields,EXCLUDED,Quality diagnostic or duplicate review indicator.

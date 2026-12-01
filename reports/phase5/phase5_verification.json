@@ -1,0 +1,18 @@
+{
+  "phase": 5,
+  "status": "passed",
+  "checks_passed": 36,
+  "checks_failed": 0,
+  "failures": [],
+  "champion": "Gradient Boosting",
+  "test_metrics": {
+    "roc_auc": 0.6996307315348854,
+    "pr_auc": 0.363379182836827,
+    "accuracy": 0.6648,
+    "precision": 0.33555555555555555,
+    "recall": 0.6129417382999045,
+    "f1": 0.4336881229937489,
+    "brier_score": 0.15371008162880556,
+    "log_loss": 0.4764819874623585
+  }
+}

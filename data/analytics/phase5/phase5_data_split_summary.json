@@ -1,0 +1,100 @@
+{
+  "rows_scanned": 2260701,
+  "unresolved_rows_excluded": 912602,
+  "labelled_rows_without_valid_issue_date": 0,
+  "status_counts": {
+    "Fully Paid": 1076751,
+    "Charged Off": 268559,
+    "Current": 878317,
+    "Late (31-120 days)": 21467,
+    "In Grace Period": 8436,
+    "Late (16-30 days)": 4349,
+    "Default": 40,
+    "(Missing)": 33,
+    "Does not meet the credit policy. Status:Fully Paid": 1988,
+    "Does not meet the credit policy. Status:Charged Off": 761
+  },
+  "split_full_counts": {
+    "train": {
+      "records": 616554,
+      "defaults": 110381,
+      "non_defaults": 506173,
+      "earliest_month": "2007-06",
+      "latest_month": "2015-06"
+    },
+    "validation": {
+      "records": 535769,
+      "defaults": 117783,
+      "non_defaults": 417986,
+      "earliest_month": "2015-07",
+      "latest_month": "2017-02"
+    },
+    "test": {
+      "records": 195776,
+      "defaults": 41196,
+      "non_defaults": 154580,
+      "earliest_month": "2017-03",
+      "latest_month": "2018-12"
+    }
+  },
+  "split_sample_counts": {
+    "train": {
+      "sample_records": 60000,
+      "sample_defaults": 10875,
+      "sample_non_defaults": 49125,
+      "sample_default_rate": 0.18125
+    },
+    "validation": {
+      "sample_records": 20000,
+      "sample_defaults": 4375,
+      "sample_non_defaults": 15625,
+      "sample_default_rate": 0.21875
+    },
+    "test": {
+      "sample_records": 20000,
+      "sample_defaults": 4188,
+      "sample_non_defaults": 15812,
+      "sample_default_rate": 0.2094
+    }
+  },
+  "boundaries": {
+    "train_end": "2015-06",
+    "validation_end": "2017-02",
+    "first_month": "2007-06",
+    "last_month": "2018-12"
+  },
+  "sampling": {
+    "method": "Deterministic uniform random-priority reservoir sample",
+    "seed": 42,
+    "capacities": {
+      "train": 60000,
+      "validation": 20000,
+      "test": 20000
+    },
+    "natural_class_prevalence_preserved": true
+  },
+  "model_selection": {
+    "selection_metric": "Validation PR-AUC",
+    "champion_family": "Gradient Boosting",
+    "champion_validation_metrics": {
+      "roc_auc": 0.7158751158857143,
+      "pr_auc": 0.4104234252543837,
+      "accuracy": 0.6638,
+      "precision": 0.35217117684078036,
+      "recall": 0.6395428571428572,
+      "f1": 0.45422077922077925,
+      "brier_score": 0.20992949222870017,
+      "log_loss": 0.6063584982845625,
+      "parameters": {
+        "n_estimators": 150,
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "min_samples_leaf": 25,
+        "subsample": 0.8
+      }
+    },
+    "threshold_selection": "Maximum validation F1 after calibration",
+    "decision_threshold": 0.18527925863741865,
+    "calibration": "Platt scaling using an independent training-period holdout"
+  }
+}

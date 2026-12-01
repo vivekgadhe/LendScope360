@@ -1,0 +1,126 @@
+{
+  "phase": 5,
+  "status": "completed",
+  "dataset": "data\\processed\\phase2\\accepted_loans_phase2_features.csv.gz",
+  "rows_scanned": 2260701,
+  "resolved_rows_by_split": {
+    "train": {
+      "records": 616554,
+      "defaults": 110381,
+      "non_defaults": 506173,
+      "earliest_month": "2007-06",
+      "latest_month": "2015-06"
+    },
+    "validation": {
+      "records": 535769,
+      "defaults": 117783,
+      "non_defaults": 417986,
+      "earliest_month": "2015-07",
+      "latest_month": "2017-02"
+    },
+    "test": {
+      "records": 195776,
+      "defaults": 41196,
+      "non_defaults": 154580,
+      "earliest_month": "2017-03",
+      "latest_month": "2018-12"
+    }
+  },
+  "sample_counts": {
+    "train": {
+      "sample_records": 60000,
+      "sample_defaults": 10875,
+      "sample_non_defaults": 49125,
+      "sample_default_rate": 0.18125
+    },
+    "validation": {
+      "sample_records": 20000,
+      "sample_defaults": 4375,
+      "sample_non_defaults": 15625,
+      "sample_default_rate": 0.21875
+    },
+    "test": {
+      "sample_records": 20000,
+      "sample_defaults": 4188,
+      "sample_non_defaults": 15812,
+      "sample_default_rate": 0.2094
+    }
+  },
+  "feature_count": 36,
+  "numeric_feature_count": 31,
+  "categorical_feature_count": 5,
+  "feature_columns": [
+    "p2_term_months",
+    "p2_emp_length_years_est",
+    "p2_loan_amnt_validated",
+    "p2_annual_inc_validated",
+    "p2_dti_validated_pct",
+    "p2_revol_util_validated_pct",
+    "p2_is_joint_application",
+    "p2_household_annual_income_validated",
+    "p2_household_dti_validated_pct",
+    "p2_loan_to_household_income_ratio",
+    "p2_log_loan_amnt",
+    "p2_log_annual_inc",
+    "p2_revolving_balance_to_income_ratio",
+    "p2_open_to_total_account_ratio",
+    "p2_has_recent_2yr_delinquency",
+    "p2_has_public_record",
+    "delinq_2yrs",
+    "inq_last_6mths",
+    "mths_since_last_delinq",
+    "mths_since_last_record",
+    "open_acc",
+    "pub_rec",
+    "revol_bal",
+    "total_acc",
+    "p2_grade_risk_ordinal",
+    "p2_subgrade_risk_ordinal",
+    "p2_credit_history_months_at_issue",
+    "p2_funded_amnt_validated",
+    "p2_int_rate_validated_pct",
+    "p2_installment_to_household_monthly_income_ratio",
+    "p2_funded_to_requested_ratio",
+    "home_ownership",
+    "verification_status",
+    "purpose",
+    "initial_list_status",
+    "disbursement_method"
+  ],
+  "excluded_geographic_fields": [
+    "addr_state"
+  ],
+  "excluded_fico_fields": [
+    "p2_fico_midpoint",
+    "p2_fico_range_width"
+  ],
+  "champion_family": "Gradient Boosting",
+  "validation_threshold": 0.18527925863741865,
+  "validation_f1_at_threshold": 0.45578515853760565,
+  "test_metrics": {
+    "roc_auc": 0.6996307315348854,
+    "pr_auc": 0.363379182836827,
+    "accuracy": 0.6648,
+    "precision": 0.33555555555555555,
+    "recall": 0.6129417382999045,
+    "f1": 0.4336881229937489,
+    "brier_score": 0.15371008162880556,
+    "log_loss": 0.4764819874623585
+  },
+  "target_mapping": {
+    "fully paid": 0,
+    "charged off": 1,
+    "default": 1,
+    "does not meet the credit policy. status:fully paid": 0,
+    "does not meet the credit policy. status:charged off": 1
+  },
+  "unresolved_rows_excluded": 912602,
+  "test_was_used_for_model_selection": false,
+  "source_dataset_modified": false,
+  "models_saved": [
+    "logistic_regression.joblib",
+    "random_forest.joblib",
+    "gradient_boosting.joblib",
+    "champion_calibrated.joblib"
+  ]
+}

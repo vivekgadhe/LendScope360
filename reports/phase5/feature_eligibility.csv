@@ -1,0 +1,40 @@
+feature,feature_type,availability,decision,reason
+p2_term_months,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_emp_length_years_est,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_loan_amnt_validated,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_annual_inc_validated,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_dti_validated_pct,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_revol_util_validated_pct,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_is_joint_application,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_household_annual_income_validated,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_household_dti_validated_pct,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_loan_to_household_income_ratio,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_log_loan_amnt,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_log_annual_inc,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_revolving_balance_to_income_ratio,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_open_to_total_account_ratio,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_has_recent_2yr_delinquency,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_has_public_record,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+delinq_2yrs,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+inq_last_6mths,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+mths_since_last_delinq,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+mths_since_last_record,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+open_acc,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+pub_rec,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+revol_bal,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+total_acc,numeric,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_grade_risk_ordinal,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_subgrade_risk_ordinal,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_credit_history_months_at_issue,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_funded_amnt_validated,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_int_rate_validated_pct,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_installment_to_household_monthly_income_ratio,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+p2_funded_to_requested_ratio,numeric,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+home_ownership,categorical,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+verification_status,categorical,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+purpose,categorical,application,INCLUDED,Explicit Phase 2 predictor whitelist.
+initial_list_status,categorical,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+disbursement_method,categorical,issuance,INCLUDED,Explicit Phase 2 predictor whitelist.
+addr_state,,,EXCLUDED,Geographic proxy risk; excluded from the initial baseline model.
+p2_fico_midpoint,,,EXCLUDED,Phase 2 engineered FICO lineage requires reconciliation.
+p2_fico_range_width,,,EXCLUDED,Phase 2 engineered FICO lineage requires reconciliation.
