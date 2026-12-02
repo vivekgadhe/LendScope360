@@ -1,0 +1,33 @@
+{
+  "phase": 6,
+  "status": "sql_export_completed",
+  "database": "lendscope_warehouse",
+  "postgresql_version": "16.15",
+  "schema": "model_risk",
+  "scoring_run_id": "a2e91c40-6579-4ce7-9b93-644d705b3c51",
+  "model_version": "phase5-complete-gradient-boosting-calibrated",
+  "model_artifact_sha256": "326ea8c39f4ee143ad224bd0a9b618b4f7a4bb8314af0f67bfddd597f4878434",
+  "loan_rows_expected": 2260701,
+  "loan_rows_loaded": 2260701,
+  "resolved_rows_loaded": 1348099,
+  "observed_defaults_loaded": 269360,
+  "low_risk_rows": 1055674,
+  "medium_risk_rows": 854446,
+  "high_risk_rows": 350581,
+  "aggregate_rows_expected": 229,
+  "aggregate_rows_loaded": 229,
+  "loan_row_reconciliation": true,
+  "aggregate_row_reconciliation": true,
+  "risk_band_thresholds": {
+    "lower": 0.14256349883163658,
+    "upper": 0.2932569760976075
+  },
+  "risk_band_validation_status": "validated_on_independent_test",
+  "copy_elapsed_seconds": 243.57,
+  "tables": [
+    "model_risk.scoring_runs",
+    "model_risk.loan_risk_scores",
+    "model_risk.portfolio_aggregates"
+  ],
+  "password_logged": false
+}

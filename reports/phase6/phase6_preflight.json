@@ -1,0 +1,14 @@
+{
+  "phase": 6,
+  "status": "preflight_passed",
+  "champion_model": "Gradient Boosting",
+  "phase5_baseline_tag": "phase-5-complete",
+  "dataset": "data\\processed\\phase2\\accepted_loans_phase2_features.csv.gz",
+  "dataset_rows": 2260701,
+  "predictor_count": 36,
+  "sample_records_scored": 100,
+  "probability_min": 0.023823755699578272,
+  "probability_max": 0.5172492332748102,
+  "mean_probability": 0.19762444988075878,
+  "risk_probability_interpretation": "Historical resolved-loan outcome probability estimate; not fixed-horizon regulatory PD."
+}

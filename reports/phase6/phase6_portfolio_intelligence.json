@@ -1,0 +1,58 @@
+{
+  "phase": 6,
+  "status": "portfolio_intelligence_completed",
+  "scoring_run_id": "a2e91c40-6579-4ce7-9b93-644d705b3c51",
+  "model_version": "phase5-complete-gradient-boosting-calibrated",
+  "model_artifact_sha256": "326ea8c39f4ee143ad224bd0a9b618b4f7a4bb8314af0f67bfddd597f4878434",
+  "source_score_rows": 2260701,
+  "segmented_output": "data/processed/phase6/loan_level_risk_scores_segmented.csv.gz",
+  "rows_reconciled": true,
+  "risk_band_thresholds": {
+    "lower": 0.14256349883163658,
+    "upper": 0.2932569760976075
+  },
+  "risk_band_validation_status": "validated_on_independent_test",
+  "risk_band_test_validation": {
+    "passed": true,
+    "test_band_ordering_passed": true,
+    "minimum_test_support_passed": true,
+    "minimum_test_band_share": 0.05,
+    "resolved_test_counts": [
+      90252,
+      77521,
+      28003
+    ],
+    "observed_test_default_rates": [
+      0.10713335992554182,
+      0.2588072909276196,
+      0.409384708781202
+    ],
+    "risk_band_order": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "reason": "Independent test cohort confirms increasing observed default rates and minimum support."
+  },
+  "validation_default_rates": {
+    "Low": 0.1094699202326221,
+    "Medium": 0.2637758631845625,
+    "High": 0.4594977975760894
+  },
+  "independent_test_default_rates": {
+    "Low": 0.10713335992554182,
+    "Medium": 0.2588072909276196,
+    "High": 0.409384708781202
+  },
+  "exposure_definition": "Original funded principal from funded_amnt. Probability-weighted funded principal equals funded amount multiplied by estimated historical default-outcome probability. This is not EAD, expected credit loss or current outstanding balance.",
+  "geography_policy": "addr_state used only for aggregate portfolio reporting, not as a model predictor.",
+  "unresolved_outcomes": "Scored but excluded from observed historical default-rate denominators.",
+  "source_dataset_modified": false,
+  "generated_tables": [
+    "portfolio_risk_summary.csv",
+    "risk_distribution_by_grade.csv",
+    "risk_distribution_by_purpose.csv",
+    "risk_distribution_by_geography.csv",
+    "predicted_vs_historical_outcomes.csv"
+  ]
+}
